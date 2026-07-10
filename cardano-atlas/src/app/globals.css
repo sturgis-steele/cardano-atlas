@@ -1,0 +1,108 @@
+@import "@xyflow/react/dist/style.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-geist-sans: "Inter";
+  --font-geist-mono: "SFMono-Regular";
+  --background: 200 40% 98%;
+  --foreground: 215 35% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 215 35% 12%;
+  --muted: 202 28% 93%;
+  --muted-foreground: 210 12% 42%;
+  --accent: 171 74% 43%;
+  --accent-foreground: 190 80% 7%;
+  --primary: 195 100% 38%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 222 42% 16%;
+  --secondary-foreground: 180 55% 90%;
+  --border: 202 21% 84%;
+  --input: 202 21% 84%;
+  --ring: 174 82% 40%;
+}
+
+.dark {
+  --background: 222 58% 6%;
+  --foreground: 186 38% 94%;
+  --card: 218 48% 10%;
+  --card-foreground: 186 38% 94%;
+  --muted: 217 38% 15%;
+  --muted-foreground: 195 18% 68%;
+  --accent: 164 90% 43%;
+  --accent-foreground: 190 84% 7%;
+  --primary: 193 94% 54%;
+  --primary-foreground: 211 100% 8%;
+  --secondary: 215 35% 16%;
+  --secondary-foreground: 190 46% 92%;
+  --border: 207 33% 22%;
+  --input: 207 33% 22%;
+  --ring: 166 95% 45%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(20, 184, 166, 0.12), transparent 32rem),
+    radial-gradient(circle at 85% 18%, rgba(14, 165, 233, 0.13), transparent 28rem),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  letter-spacing: 0;
+}
+
+::selection {
+  background: rgba(45, 212, 191, 0.32);
+}
+
+.glass-panel {
+  background: color-mix(in srgb, hsl(var(--card)) 78%, transparent);
+  border: 1px solid hsl(var(--border));
+  box-shadow: 0 24px 90px rgba(3, 7, 18, 0.22);
+  backdrop-filter: blur(18px);
+}
+
+.atlas-grid {
+  background-size: 48px 48px;
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+.react-flow__node {
+  border-radius: 999px;
+}
+
+.react-flow__controls {
+  border: 1px solid hsl(var(--border));
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+.react-flow__controls-button {
+  background: hsl(var(--card));
+  border-bottom: 1px solid hsl(var(--border));
+  color: hsl(var(--foreground));
+}
+
+.dark .react-flow__pane {
+  cursor: grab;
+}
